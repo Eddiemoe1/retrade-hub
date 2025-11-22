@@ -44,6 +44,7 @@ const Header = ({ userName }: HeaderProps) => {
             placeholder="Search products..."
             className="pl-10 bg-muted/50"
           />
+          
         </div>
       </div>
     </header>
