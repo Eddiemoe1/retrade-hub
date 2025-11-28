@@ -1,6 +1,5 @@
 import ProductCard from "./ProductCard";
 
-
 const recentProducts = [
   {
     id: 1,
