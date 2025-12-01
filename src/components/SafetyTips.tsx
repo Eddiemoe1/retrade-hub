@@ -42,6 +42,7 @@ const SafetyTips = () => {
                     <div className="p-2 rounded-lg bg-primary/10">
                       <Icon className="h-5 w-5 text-primary" />
                     </div>
+                    
                     <CardTitle className="text-base">{tip.title}</CardTitle>
                   </div>
                 </CardHeader>
